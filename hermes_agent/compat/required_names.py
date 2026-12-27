@@ -72,6 +72,7 @@ REQUIRED_NAMES: dict[str, str] = {
     "agent.compaction.compaction_display": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: gateway/platforms/api_server.py:310@canary.20261226T205946Z-v1.1.1
     "agent.compaction.compaction_events": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: agent/codex_runtime.py:307@canary.20261226T205946Z-v1.1.1
     "agent.compaction.compression_lock_attestation": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: agent/turn_api_request.py:260@canary.20261226T205946Z-v1.1.1
+    "agent.compaction.context_breakdown": "module",  # canary.20261226T205946Z-v1.1.1: gateway/slash_commands_status.py:223@canary.20261226T205946Z-v1.1.1
     "agent.compaction.conversation_compression_archive": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: agent/compaction/conversation_compression_store.py:165@canary.20261226T205946Z-v1.1.1
     "agent.compaction.conversation_compression_checkpoint": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: agent/agent_init.py:1324@canary.20261226T205946Z-v1.1.1
     "agent.compaction.conversation_compression_deadline": "module",  # canary.20261226T064437Z-v1.1.1..canary.20261226T205946Z-v1.1.1: agent/compaction/compression_facade.py:272@canary.20261226T205946Z-v1.1.1

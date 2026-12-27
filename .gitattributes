@@ -51,6 +51,7 @@ tests/fixtures/prompt_surface/** text eol=lf
 /agent/compaction/compaction_display.py linguist-generated=true
 /agent/compaction/compaction_events.py linguist-generated=true
 /agent/compaction/compression_lock_attestation.py linguist-generated=true
+/agent/compaction/context_breakdown.py linguist-generated=true
 /agent/compaction/context_compressor_handoff_drive.py linguist-generated=true
 /agent/compaction/conversation_compression_archive.py linguist-generated=true
 /agent/compaction/conversation_compression_checkpoint.py linguist-generated=true

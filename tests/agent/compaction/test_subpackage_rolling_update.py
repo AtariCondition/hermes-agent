@@ -21,6 +21,7 @@ SHIMMED = {
     "agent.compaction.compaction_display": "agent.compaction.ui.display",
     "agent.compaction.compaction_events": "agent.compaction.ui.events",
     "agent.compaction.compression_lock_attestation": "agent.compaction.persistence.lock_attestation",
+    "agent.compaction.context_breakdown": "agent.compaction.ui.breakdown",
     "agent.compaction.conversation_compression_archive": "agent.compaction.persistence.archive",
     "agent.compaction.conversation_compression_checkpoint": "agent.compaction.persistence.checkpoint",
     "agent.compaction.conversation_compression_deadline": "agent.compaction.persistence.deadline",
